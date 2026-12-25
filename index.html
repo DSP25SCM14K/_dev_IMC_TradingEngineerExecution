@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080f17">
+<meta name="description" content="Dev Kumar's engineering portfolio: execution systems, market connectivity, Linux networking and open source projects.">
+<title>Dev Kumar | Systems Engineering</title>
+<style>
+:root{color-scheme:dark;--bg:#080f17;--panel:#101b26;--panel2:#14212c;--line:#263541;--text:#edf4f5;--muted:#a0b0bd;--mint:#6cf3c3;--amber:#eab879;--mono:ui-monospace,SFMono-Regular,Consolas,monospace;--sans:Inter,ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--text);font-family:var(--sans);line-height:1.6;-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}button,input{font:inherit}button{cursor:pointer}a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--mint);outline-offset:4px}::selection{background:var(--mint);color:var(--bg)}
+.wrap{width:min(1320px,90%);margin:auto}.mono{font-family:var(--mono);font-size:11px;letter-spacing:.13em;text-transform:uppercase}.muted{color:var(--muted)}.mint{color:var(--mint)}
+header{position:sticky;top:0;z-index:10;background:rgba(8,15,23,.94);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:25px}.brand{display:flex;align-items:center;gap:12px;font-weight:700;font-size:19px;letter-spacing:-.045em;white-space:nowrap}.mark{width:37px;height:37px;border:1px solid #426359;border-radius:10px;display:grid;place-items:center;background:#102b28;color:var(--mint)}.mark svg{width:24px;height:24px}.navlinks{display:flex;gap:29px;align-items:center;color:#bac7d0;font-size:14px;font-weight:500}.navlinks a:hover,.navlinks a.active{color:var(--mint)}.contact{padding:9px 17px;border:1px solid #426359;border-radius:8px;color:var(--mint);font-size:14px;font-weight:650}.contact:hover{background:#17352d}.menu{display:none;background:transparent;border:1px solid var(--line);color:var(--text);border-radius:8px;padding:7px 12px}
+.hero{position:relative;overflow:hidden;min-height:610px;display:flex;align-items:center;background:radial-gradient(ellipse at 75% 42%,#16392f 0%,#0a1923 36%,#080f17 72%);border-bottom:1px solid var(--line)}#market-art{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}.hero-shade{position:absolute;inset:0;background:linear-gradient(90deg,#080f17 0%,rgba(8,15,23,.97) 23%,rgba(8,15,23,.73) 41%,rgba(8,15,23,.08) 66%,transparent 100%);pointer-events:none}.hero-content{position:relative;z-index:1;padding:75px 0 90px;pointer-events:none}.hero-copy{max-width:650px;pointer-events:auto}.eyebrow{display:flex;align-items:center;gap:11px;color:var(--mint);font-weight:600}.eyebrow:before{content:"";width:24px;height:1px;background:var(--mint)}h1,h2,h3,p{margin:0}h1{font-size:clamp(56px,6.6vw,104px);line-height:.99;letter-spacing:-.075em;font-weight:680;margin:26px 0 22px}h1 span{color:var(--mint)}.intro{color:#b6c5ce;font-size:clamp(17px,1.5vw,22px);max-width:500px;line-height:1.55}.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}.btn{display:inline-flex;align-items:center;gap:10px;border-radius:8px;padding:12px 19px;font-size:14px;font-weight:700;transition:transform .2s,background .2s,border-color .2s}.btn:hover{transform:translateY(-2px)}.primary{background:var(--mint);color:#09231b;border:1px solid var(--mint)}.secondary{border:1px solid #435361;background:#101b26a8;color:var(--text)}.icon{width:17px;height:17px;display:inline-block;vertical-align:middle;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}.art-label{position:absolute;right:5%;bottom:23px;color:#a5c4b9;border:1px solid #34564c;background:#0a1a20bb;border-radius:8px;padding:9px 13px;display:flex;align-items:center;gap:9px}.pulse-dot{height:7px;width:7px;border-radius:50%;background:var(--mint);box-shadow:0 0 12px var(--mint);animation:pulse 2s infinite}@keyframes pulse{50%{opacity:.45}}
+.metrics{border-bottom:1px solid var(--line);background:#0c1620}.metric-grid{display:grid;grid-template-columns:repeat(4,1fr);padding:24px 0}.metric{padding:3px 24px;border-left:1px solid var(--line)}.metric:first-child{border:0;padding-left:0}.metric strong{display:block;font-size:clamp(25px,3vw,44px);line-height:1.15;letter-spacing:-.06em;font-weight:650;color:var(--text)}.metric span{font-size:13px;color:var(--muted)}
+section{padding:90px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:34px}.section-kicker{color:var(--mint);margin-bottom:10px}.section-head h2{font-size:clamp(34px,4.2vw,61px);line-height:1.08;letter-spacing:-.06em;font-weight:650}.section-head p{color:var(--muted);max-width:430px;font-size:16px}.rule{height:1px;background:var(--line)}
+.flow-section{background:linear-gradient(145deg,#101c26,#0a131d 65%)}.flow-board{border:1px solid #30434d;border-radius:18px;background:radial-gradient(ellipse at 45% 0%,#18352f 0%,#101b26 53%);padding:24px;overflow:hidden}.board-top{display:flex;justify-content:space-between;align-items:center;color:var(--muted);margin-bottom:26px}.flow-nodes{display:grid;grid-template-columns:repeat(4,1fr);position:relative;gap:16px}.flow-nodes:before{content:"";position:absolute;top:35px;left:12%;right:12%;height:2px;background:repeating-linear-gradient(90deg,#547d70 0 7px,transparent 7px 13px)}.flow-nodes:after{content:"";position:absolute;top:32px;left:12%;width:8px;height:8px;background:var(--mint);border-radius:50%;box-shadow:0 0 13px var(--mint);animation:travel 4s linear infinite;pointer-events:none}@keyframes travel{to{left:88%}}.node{position:relative;z-index:1;display:flex;align-items:center;flex-direction:column;gap:10px;background:none;border:0;color:var(--muted);font-weight:600;font-size:14px}.node-icon{width:70px;height:70px;border:1px solid #39534e;border-radius:17px;display:grid;place-items:center;background:#13242a;color:#a4c9bb;transition:.2s}.node .icon{width:29px;height:29px}.node[aria-pressed=true] .node-icon,.node:hover .node-icon{border-color:var(--mint);color:var(--mint);background:#173a30;box-shadow:0 0 24px #6cf3c31c}.node[aria-pressed=true]{color:var(--mint)}.flow-detail{margin-top:24px;border-top:1px solid #31443e;padding:18px 0 0;min-height:83px;display:flex;gap:18px;align-items:baseline}.flow-detail strong{color:var(--mint);white-space:nowrap}.flow-detail p{color:#b9c7ce;font-size:15px}
+.experience{background:#0b141e}.timeline{display:grid;gap:18px}.role{display:grid;grid-template-columns:245px 1fr;gap:28px;padding:26px;border:1px solid var(--line);border-radius:14px;background:var(--panel)}.role h3{font-size:22px;line-height:1.25;letter-spacing:-.035em;margin-bottom:8px}.role-title{color:var(--mint);font-size:14px;font-weight:600}.role-meta{color:var(--muted);font-size:13px;margin-top:12px}.role ul{margin:0;padding:0;list-style:none;display:grid;gap:12px}.role li{position:relative;padding-left:20px;color:#c3cfd6;font-size:15px}.role li:before{content:"";position:absolute;left:1px;top:.65em;width:6px;height:6px;border-radius:50%;background:var(--mint)}
+.projects{background:var(--bg)}.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}.filter{color:var(--muted);background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:13px;font-weight:600}.filter[aria-pressed=true]{color:#0a241b;background:var(--mint);border-color:var(--mint)}.project-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.project{display:flex;flex-direction:column;min-width:0;border:1px solid var(--line);background:var(--panel);border-radius:14px;overflow:hidden;transition:transform .22s,border-color .22s}.project:hover{transform:translateY(-4px);border-color:#547a6a}.project-art{height:106px;overflow:hidden;position:relative;background:linear-gradient(130deg,#142a2b,#101c29)}.project-art svg{width:100%;height:100%;display:block}.project-art .art-path{stroke-dasharray:5 5;animation:dash 16s linear infinite}@keyframes dash{to{stroke-dashoffset:-100}}.project-body{padding:19px;display:flex;flex-direction:column;flex:1;gap:9px}.tag{color:var(--mint);font-size:10px}.project h3{font-size:20px;line-height:1.25;letter-spacing:-.035em}.project p{font-size:14px;color:var(--muted);flex:1}.project-links{display:flex;flex-wrap:wrap;gap:15px;border-top:1px solid var(--line);padding-top:12px;margin-top:5px}.project-links a{font-size:13px;font-weight:650;color:var(--mint);display:inline-flex;gap:5px;align-items:center}.project-links a:hover{text-decoration:underline}.project-links .icon{width:14px;height:14px}
+.research{background:#101b26;border-top:1px solid var(--line)}.research-card{border:1px solid var(--line);border-radius:15px;background:#14232e;padding:25px;display:flex;align-items:center;justify-content:space-between;gap:24px}.research-card h3{font-size:24px;letter-spacing:-.04em;line-height:1.3;margin:6px 0}.research-card p{color:var(--muted)}.research-card .project-links{border:0;min-width:165px}.education{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:18px}.edu{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:20px}.edu h3{font-size:18px}.edu p{color:var(--muted)}.connect{display:flex;flex-wrap:wrap;gap:14px;margin-top:28px}.connect a{color:var(--mint);font-size:14px;font-weight:600}.connect a:hover{text-decoration:underline}
+@media(max-width:900px){.navlinks{gap:16px}.hero{min-height:550px}.hero-shade{background:linear-gradient(90deg,#080f17 0%,#080f17e8 32%,#080f1760 75%,transparent)}.project-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.role{grid-template-columns:190px 1fr}.section-head{align-items:start;flex-direction:column;gap:10px}}
+@media(max-width:650px){.wrap{width:90%}.nav{height:64px}.menu{display:block}.navlinks{display:none;position:absolute;left:0;right:0;top:64px;padding:20px 5%;background:#0c1720;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:16px}.navlinks.open{display:flex}.hero{min-height:590px;align-items:start}.hero-content{padding:65px 0 150px}.hero-shade{background:linear-gradient(180deg,#080f17 0%,#080f17e8 40%,#080f1735 80%,#080f1760 100%)}h1{font-size:clamp(52px,12vw,72px)}.art-label{bottom:13px;font-size:9px}.metric-grid{grid-template-columns:1fr 1fr;gap:18px}.metric{padding-left:15px}.metric:nth-child(3){border:0;padding-left:0}section{padding:56px 0}.role{grid-template-columns:1fr;gap:18px;padding:19px}.project-grid,.education{grid-template-columns:1fr}.flow-board{padding:16px}.flow-nodes{gap:3px}.node{font-size:11px;padding:0}.node-icon{width:48px;height:48px;border-radius:12px}.node .icon{width:23px;height:23px}.flow-nodes:before{top:24px}.flow-nodes:after{top:21px}.flow-detail{display:block}.flow-detail p{margin-top:5px}.research-card{display:block}.research-card .project-links{margin-top:12px;padding:0}.board-top{font-size:9px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+h1{letter-spacing:-.055em}
+.principles{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:28px}
+.principle{padding:20px;border-top:1px solid #355249}
+.principle .mono{color:var(--mint)}
+.principle h3{font-size:20px;letter-spacing:-.035em;margin:8px 0}
+.principle p{color:var(--muted);font-size:15px}
+@media(max-width:650px){.principles{grid-template-columns:1fr;gap:3px}}
+</style>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true"><defs>
+<symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+<symbol id="i-out" viewBox="0 0 24 24"><path d="M13 5h6v6m0-6L9 15M19 14v5H5V5h5"/></symbol>
+<symbol id="i-wave" viewBox="0 0 24 24"><path d="M2 13h4l3-8 5 15 3-8h5"/></symbol>
+<symbol id="i-network" viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="6" rx="1"/><rect x="2" y="16" width="6" height="6" rx="1"/><rect x="16" y="16" width="6" height="6" rx="1"/><path d="M12 8v4H5v4m7-4h7v4"/></symbol>
+<symbol id="i-chip" viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="2"/><rect x="9" y="9" width="6" height="6" rx="1"/><path d="M9 2v3m6-3v3M9 19v3m6-3v3M2 9h3m-3 6h3m14-6h3m-3 6h3"/></symbol>
+<symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 2 3 6v6c0 5 4 8 9 10 5-2 9-5 9-10V6zM8 12l3 3 5-6"/></symbol>
+</defs></svg>
+<header><div class="wrap nav">
+<a class="brand" href="#top" aria-label="Dev Kumar home"><span class="mark"><svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 6v16h7l8-8-8-8H5zM11 9v10m0-5 12-8m-9 8 9 8"/></svg></span>Dev Kumar</a>
+<button class="menu" id="menu" aria-expanded="false" aria-controls="navlinks">Menu</button>
+<nav class="navlinks" id="navlinks" aria-label="Main navigation"><a href="#systems">Systems</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#research">Research</a><a class="contact" href="mailto:devkumar.dklv@gmail.com">Contact ↗</a></nav>
+</div></header>
+<main id="top">
+<div class="hero"><canvas id="market-art" aria-hidden="true"></canvas><div class="hero-shade"></div>
+<div class="wrap hero-content"><div class="hero-copy"><div class="eyebrow mono">Systems engineering portfolio</div><h1 aria-label="Engineering at market speed">Engineering at<br>market <span id="hero-word" aria-hidden="true">speed.</span></h1><p class="intro">I build low latency execution systems, exchange connectivity, and reliable infrastructure on Linux.</p><div class="actions"><a class="btn primary" href="#experience">Explore experience <svg class="icon"><use href="#i-arrow"/></svg></a><a class="btn secondary" href="#projects">View projects</a></div></div></div>
+<div class="art-label mono"><i class="pulse-dot"></i> Market signal simulation</div></div>
+<div class="metrics"><div class="wrap metric-grid">
+<div class="metric"><strong>38%</strong><span>Lower median tick to trade latency</span></div>
+<div class="metric"><strong>99.99%</strong><span>Distributed system uptime</span></div>
+<div class="metric"><strong>500K+</strong><span>Messages processed per second</span></div>
+<div class="metric"><strong>14</strong><span>Releases without production incidents</span></div>
+</div></div>
+<section class="flow-section" id="systems"><div class="wrap">
+<div class="section-head"><div><div class="section-kicker mono">01 / Systems</div><h2>From feed to execution</h2></div><p>My engineering approach follows the signal through the system, with measurement and recovery built into each stage.</p></div>
+<div class="flow-board"><div class="board-top mono"><span>Execution architecture</span><span class="mint">Interactive model</span></div>
+<div class="flow-nodes" id="flow-nodes"></div><div class="flow-detail" aria-live="polite"><strong id="flow-title"></strong><p id="flow-text"></p></div></div>
+<div class="principles" aria-label="Engineering interests">
+<article class="principle"><span class="mono">01 / Investigate</span><h3>Follow the evidence</h3><p>I enjoy tracing a difficult incident from an unexpected latency spike to the packet, clock, or scheduling behavior behind it.</p></article>
+<article class="principle"><span class="mono">02 / Improve</span><h3>Make recovery repeatable</h3><p>I build monitors and automation that turn recurring operational work into measurable, repeatable recovery steps.</p></article>
+<article class="principle"><span class="mono">03 / Experiment</span><h3>Explore the whole stack</h3><p>I like testing ideas across Linux, networking, and hardware, then measuring their effect on the full execution path.</p></article>
+</div>
+</div></section>
+<section class="experience" id="experience"><div class="wrap"><div class="section-head"><div><div class="section-kicker mono">02 / Career</div><h2>Professional experience</h2></div><p>Execution, connectivity, and production reliability across trading environments.</p></div><div class="timeline" id="timeline"></div></div></section>
+<section class="projects" id="projects"><div class="wrap"><div class="section-head"><div><div class="section-kicker mono">03 / Open source</div><h2>Project laboratory</h2></div><p>Hands-on experiments spanning market infrastructure, systems programming, and applied AI.</p></div><div class="filters" id="filters" aria-label="Filter projects"></div><div class="project-grid" id="project-grid"></div></div></section>
+<section class="research" id="research"><div class="wrap"><div class="section-head"><div><div class="section-kicker mono">04 / Research & education</div><h2>Research and learning</h2></div></div>
+<div class="research-card"><div><span class="mono mint">IEEE publication</span><h3>A Comparative Study of Movie Recommendation Systems</h3><p>Research on approaches to movie recommendation.</p></div><div class="project-links"><a href="https://ieeexplore.ieee.org/document/10094480" target="_blank" rel="noopener">Paper ↗</a><a href="https://github.com/devthedevil/Comparative-Study-of-Movie-Recommendation-System/blob/main/Netflix_Movie.ipynb" target="_blank" rel="noopener">SourceCode ↗</a><a href="https://drive.google.com/file/d/1rayr6Cht6quyLUJOXWOAcBi_rxQp2Ol0/view" target="_blank" rel="noopener">Certificate ↗</a></div></div>
+<div class="education"><div class="edu"><h3>Illinois Institute of Technology</h3><p>M.S., Computer Science</p></div><div class="edu"><h3>National Institute of Technology Calicut</h3><p>B.S., Computer Science</p></div></div>
+<div class="connect"><a href="mailto:devkumar.dklv@gmail.com">Email ↗</a><a href="https://github.com/devthedevil" target="_blank" rel="noopener">GitHub ↗</a><a href="https://scholar.google.com/citations?user=VXIu5a4AAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar ↗</a><a href="https://leetcode.com/u/dev_kumar_dklv/" target="_blank" rel="noopener">LeetCode ↗</a></div>
+</div></section>
+</main>
+<script>
+const roles = [
+  {
+    company:"London Stock Exchange Group", title:"Software Engineer (Trading Systems / Execution & Reliability)", location:"Chicago, IL", dates:"Mar 2025 – Present",
+    bullets:[
+      "Achieved 14 releases with zero production incidents by building regression and stress tests, latency benchmarks on PTP-synced hardware timestamps, and P50/P99/P99.9 alerting on throughput, packet drops, and clock offset.",
+      "Reduced median tick-to-trade latency by 38% (4.2µs to 2.6µs) by designing and building a C++20 execution system for options order flow on Linux with kernel-bypass networking, lock-free queues, and CPU pinning on isolated cores.",
+      "Held cross-server clock offset under 100ns and cut event-ordering discrepancies by 90% by building PTP (IEEE 1588) network infrastructure with grandmaster and boundary clocks and continuous monitors for offset, drift, and packet delay variation.",
+      "Cut p99.9 latency jitter by 45% and CPU cycles per packet by 40% by diagnosing bottlenecks with perf and VTune, then tuning NUMA placement, hugepages, and cache alignment in DPDK fast paths.",
+      "Doubled packet throughput on network offload hardware (SmartNICs, FPGA cards) by writing poll-mode DMA control software."
+    ]
+  },
+  {
+    company:"Citadel", title:"Software Engineer (Trading Systems / Exchange Connectivity)", location:"Chicago, IL", dates:"Aug 2023 – Mar 2025",
+    bullets:[
+      "Cut order-entry latency by 30% by rebuilding the FIX/OUCH exchange gateway in C++17 with zero-copy serialization and busy polling.",
+      "Increased order book update capacity 2.5x and strengthened feed resiliency by building multithreaded CME MDP 3.0 and ITCH multicast feed handlers with sequence validation, gap detection, and TCP replay recovery.",
+      "Shortened FPGA bring-up time by 50% by building host software that automates bitstream loading, DMA buffer management, health monitoring, and error recovery.",
+      "Reduced market data CPU utilization by 35% by leading a hardware/software co-design that offloaded packet parsing and normalization to FPGA, keeping risk and execution logic in software.",
+      "Processed market data at line rate with zero packet loss by partnering with hardware engineers on FPGA design, timing closure, and C++/FPGA co-simulation."
+    ]
+  },
+  {
+    company:"Tata Capital", title:"Software Engineer (Trading Systems / Linux & Networking)", location:"", dates:"Apr 2018 – Aug 2023",
+    bullets:[
+      "Sustained 99.99% uptime for distributed systems by tuning TCP/IP and UDP multicast networking and adding RDMA zero-copy transfer.",
+      "Processed 500K+ messages/sec with deterministic sub-100µs response times by building market data and order routing systems for the commodity futures and options hedging desk, parsing CME MDP 3.0 multicast feeds.",
+      "Reduced I/O latency by 35% by writing Linux kernel device drivers and userspace libraries for FPGA- and ASIC-based controllers over PCIe.",
+      "Raised real-time throughput by 60% by redesigning multithreaded schedulers, thread pools, and cache-aware data structures.",
+      "Cut defect rates by 40% by mentoring 10-15 engineers and partnering with hardware teams on interface specs, code reviews, and CI/CD."
+    ]
+  }
+];
+const timeline = document.getElementById("timeline");
+roles.forEach(r=>{
+  const article=document.createElement("article"); article.className="role";
+  const meta=document.createElement("div"), company=document.createElement("h3"), title=document.createElement("p"), dates=document.createElement("p");
+  company.textContent=r.company; title.className="role-title"; title.textContent=r.title;
+  dates.className="role-meta mono"; dates.textContent=[r.dates,r.location].filter(Boolean).join(" · ");
+  meta.append(company,title,dates);
+  const list=document.createElement("ul"); r.bullets.forEach(b=>{const li=document.createElement("li");li.textContent=b;list.append(li)});
+  article.append(meta,list);timeline.append(article);
+});
+const icon=(name)=>'<svg class="icon" aria-hidden="true"><use href="#i-'+name+'"/></svg>';
+const stages=[
+  ["Market feed","network","Receive multicast market data, validate sequence numbers, and detect gaps before they reach the order book."],
+  ["Processing","chip","Normalize events and update state using efficient queues, measured latency, and careful CPU placement."],
+  ["Execution","wave","Route orders through exchange gateways with attention to serialization, connectivity, and timing."],
+  ["Reliability","shield","Observe latency percentiles, packet loss, and clock offset. Use replay and recovery to restore a consistent state."]
+];
+const nodeArea=document.getElementById("flow-nodes");
+function selectStage(i){
+  [...nodeArea.children].forEach((b,n)=>b.setAttribute("aria-pressed",String(n===i)));
+  document.getElementById("flow-title").textContent=stages[i][0];
+  document.getElementById("flow-text").textContent=stages[i][2];
+}
+stages.forEach((s,i)=>{
+  const b=document.createElement("button");b.className="node";b.type="button";
+  b.innerHTML='<span class="node-icon">'+icon(s[1])+'</span><span>'+s[0]+'</span>';
+  b.addEventListener("click",()=>selectStage(i));nodeArea.append(b);
+});
+selectStage(0);
+// The first entries describe the two projects in the resume.
+const projects=[
+ ["Venue Watch","Market infrastructure","A Python and Bash connectivity monitor that diagnosed 9 of 9 injected faults on a simulated exchange. Automated recovery was validated with 247 tests.","venue-watch"],
+ ["CME MDP 3.0 Feed Handler","Market infrastructure","A C++20 multicast feed handler that sustained about 500K updates/sec at 600 ns median receive-to-book latency on a simulated feed.","CME-Multicast-Market-Data-Feed-Handler-C-"],
+ ["Tidepool","Market infrastructure","C++20 engine for concentrated-liquidity market making.","tidepool"],
+ ["TradeSentinel","Market infrastructure","Trading focused application with a browser demo.","tradesentinel","https://tradesentinel.vercel.app/"],
+ ["Real-time Stock Market Analysis","Market infrastructure","Pipeline for real-time stock market analysis.","Realtime-Stock-Market-Analysis"],
+ ["EXPOS","Systems","Experimental operating system project.","EXPOS"],
+ ["Character Device Driver","Systems","Linux character device driver implementation.","Character-Device-Driver"],
+ ["16-Bit RISC Processor","Systems","Processor design and hardware lab work.","Hardware-lab"],
+ ["oxide-hv","Systems","Hypervisor project written in Rust.","oxide-hv","https://oxide-hv.vercel.app/"],
+ ["Strata","Systems","C++ storage server.","strata"],
+ ["Keystone","Systems","Transactional key-value store for control-plane metadata in Go.","keystone"],
+ ["Cassandra Mail Store","Systems","Mail storage project using Cassandra.","cassandra-mail-store"],
+ ["Voting App","Systems","Application deployed with Kubernetes.","Kubernetes-K8"],
+ ["Hireloop","Systems","Go application project.","hireloop"],
+ ["MetalCompositor","Systems","Metal compositor project.","metal-compositor"],
+ ["Adserve","Systems","Ad serving project.","adserve"],
+ ["Strangers","Applications","React application with a live web demo.","Strangers","https://strangers-react.vercel.app/"],
+ ["Tic Tac Toe","Applications","Android game project.","TicTacToe-Game"],
+ ["Pitch Perfect","Applications","iOS application project.","Pitch_Perfect"],
+ ["LangChain Chat with Search","AI & research","Chat application connecting LangChain with search.","LangChain-Chat-with-Search"],
+ ["AskMyStore","AI & research","Retrieval augmented generation application for store information.","AskMyStore","https://ask-my-store.vercel.app/"],
+ ["Agentstore","AI & research","Agent orchestration using LangGraph.","agentstore"],
+ ["AgentFlow","AI & research","Agent orchestration project.","openAI-Agent-SDK"],
+ ["MCP","AI & research","Model Context Protocol project.","MCP"],
+ ["AeroInvoice","AI & research","AI powered invoice ingestion and quote extraction API.","aero-invoice-intelligence"],
+ ["AgentEval","AI & research","Swift agent evaluation project.","swift-agent-evals"]
+];
+const categories=["All projects","Market infrastructure","Systems","Applications","AI & research"];
+const grid=document.getElementById("project-grid"), filters=document.getElementById("filters");
+function art(index,category){
+  // Small, deterministic signal drawings distinguish the project cards.
+  const color=category==="Market infrastructure"?"#6cf3c3":category==="Systems"?"#70b9ed":category==="Applications"?"#eab879":"#b6a0f6";
+  let lines="";
+  for(let j=0;j<6;j++){
+    let d="M0 "+(22+j*13);
+    for(let x=0;x<=420;x+=12){
+      const y=22+j*13+Math.sin(x*.025+index*.8+j*.44)*(8+j*1.1)+Math.cos(x*.048+index+j*.3)*4;
+      d+=" L"+x+" "+y.toFixed(1);
+    }
+    lines+='<path d="'+d+'" stroke="'+color+'" opacity="'+(.18+j*.12)+'" fill="none" stroke-width="'+(j===4?1.8:1)+'" '+(j===4?'class="art-path"':'')+'/>';
+  }
+  return '<svg viewBox="0 0 420 106" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><pattern id="g'+index+'" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="'+color+'" opacity=".1"/></pattern></defs><rect width="420" height="106" fill="url(#g'+index+')"/>'+lines+'<circle cx="'+(270+index%6*16)+'" cy="65" r="3" fill="'+color+'"/></svg>';
+}
+function link(label,url){return '<a href="'+url+'" target="_blank" rel="noopener">'+label+' '+icon("out")+'</a>'}
+function renderProjects(category){
+  grid.replaceChildren();
+  projects.forEach((p,i)=>{
+    if(category!=="All projects" && p[1]!==category)return;
+    const card=document.createElement("article");card.className="project";
+    const image=document.createElement("div");image.className="project-art";image.innerHTML=art(i,p[1]);
+    const body=document.createElement("div");body.className="project-body";
+    const tag=document.createElement("span");tag.className="tag mono";tag.textContent=p[1];
+    const title=document.createElement("h3");title.textContent=p[0];
+    const desc=document.createElement("p");desc.textContent=p[2];
+    const links=document.createElement("div");links.className="project-links";
+    links.innerHTML=link("SourceCode","https://github.com/devthedevil/"+p[3])+(p[4]?link("Technical Demo",p[4]):"");
+    body.append(tag,title,desc,links);card.append(image,body);grid.append(card);
+  });
+}
+categories.forEach((c,i)=>{
+  const b=document.createElement("button");b.className="filter";b.type="button";b.textContent=c;b.setAttribute("aria-pressed",String(i===0));
+  b.addEventListener("click",()=>{[...filters.children].forEach(x=>x.setAttribute("aria-pressed",String(x===b)));renderProjects(c)});
+  filters.append(b);
+});
+renderProjects("All projects");
+const menu=document.getElementById("menu"),nav=document.getElementById("navlinks");
+menu.addEventListener("click",()=>{const open=nav.classList.toggle("open");menu.setAttribute("aria-expanded",String(open))});
+nav.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{nav.classList.remove("open");menu.setAttribute("aria-expanded","false")}));
+// A continuously rendered market landscape, with a static frame for reduced motion.
+const canvas=document.getElementById("market-art"), ctx=canvas.getContext("2d");
+const motion=window.matchMedia("(prefers-reduced-motion: reduce)");
+let width=0,height=0,dpr=1, pointer=0, targetPointer=0, frame=0;
+function resizeArt(){
+  const rect=canvas.getBoundingClientRect();width=rect.width;height=rect.height;
+  dpr=Math.min(window.devicePixelRatio||1,2);
+  canvas.width=Math.round(width*dpr);canvas.height=Math.round(height*dpr);
+  ctx.setTransform(dpr,0,0,dpr,0,0);
+}
+function surface(u,z,t){
+  const peak=(center,spread)=>Math.exp(-Math.pow((u-center)/spread,2));
+  return .54*peak(-.37+Math.sin(t*.3+z*2)*.07,.24)*Math.sin(z*5.2+.5)
+    +.66*peak(.34+Math.sin(t*.24+z*3)*.09,.23)*Math.cos(z*4.2-.9)
+    +.12*Math.sin(u*12+z*8-t*.8)+.07*Math.cos(u*19-z*5+t*.5);
+}
+function project(u,z,t){
+  const elevation=surface(u,z,t);
+  const mobile=width<650;
+  const center=mobile ? .72 : .75;
+  const spread=mobile ? .49 : .37;
+  return [width*(center+u*(.10+spread*z)+.035*(1-z)+pointer*.012*z),
+    height*(.24+.69*z-(.12+.23*z)*elevation+.055*u)];
+}
+function drawArt(ms){
+  if(!width||!height)return;
+  const t=motion.matches?0:ms*.00065;
+  pointer+=(targetPointer-pointer)*.045;
+  ctx.clearRect(0,0,width,height);
+  // Atmospheric light and a fine coordinate grid.
+  const glow=ctx.createRadialGradient(width*.78,height*.40,0,width*.78,height*.40,width*.45);
+  glow.addColorStop(0,"rgba(58,151,122,.20)");glow.addColorStop(.48,"rgba(24,92,85,.10)");glow.addColorStop(1,"rgba(8,15,23,0)");
+  ctx.fillStyle=glow;ctx.fillRect(0,0,width,height);
+  ctx.lineWidth=1;ctx.strokeStyle="rgba(101,174,151,.075)";
+  for(let x=width*.43;x<width;x+=42){ctx.beginPath();ctx.moveTo(x,0);ctx.lineTo(x,height);ctx.stroke()}
+  for(let y=18;y<height;y+=42){ctx.beginPath();ctx.moveTo(width*.43,y);ctx.lineTo(width,y);ctx.stroke()}
+  const rows=49,cols=90;
+  for(let r=0;r<=rows;r++){
+    const z=r/rows;
+    ctx.beginPath();
+    for(let c=0;c<=cols;c++){
+      const u=-1+2*c/cols, p=project(u,z,t);
+      if(c===0)ctx.moveTo(...p);else ctx.lineTo(...p);
+    }
+    const alpha=.17+.52*z;
+    ctx.strokeStyle="rgba(91,236,188,"+alpha+")";ctx.lineWidth=r%5===0?1.25:.72;ctx.stroke();
+  }
+  for(let c=0;c<=cols;c++){
+    const u=-1+2*c/cols;ctx.beginPath();
+    for(let r=0;r<=rows;r++){const p=project(u,r/rows,t);if(r===0)ctx.moveTo(...p);else ctx.lineTo(...p)}
+    ctx.strokeStyle="rgba(80,190,165,.22)";ctx.lineWidth=.65;ctx.stroke();
+  }
+  // A contrasting trace passes across the terrain.
+  ctx.beginPath();
+  for(let c=0;c<=cols;c++){
+    const u=-1+2*c/cols,z=.52+.065*Math.sin(u*4+t*.8),p=project(u,z,t);
+    if(c===0)ctx.moveTo(...p);else ctx.lineTo(...p);
+  }
+  ctx.strokeStyle="rgba(234,184,121,.9)";ctx.lineWidth=2;ctx.shadowColor="#eab879";ctx.shadowBlur=10;ctx.stroke();ctx.shadowBlur=0;
+  for(let i=0;i<10;i++){
+    const u=-.9+i*.2,z=.52+.065*Math.sin(u*4+t*.8),p=project(u,z,t);
+    ctx.beginPath();ctx.arc(p[0],p[1],i%3===0?3:1.8,0,Math.PI*2);
+    ctx.fillStyle="#f4c487";ctx.fill();
+  }
+  // Sparse floating points give the scene depth.
+  for(let i=0;i<38;i++){
+    const x=width*(.49+((i*73%101)/101)*.52), y=height*(.05+((i*37%97)/97)*.57);
+    ctx.fillStyle="rgba(142,244,202,"+(.12+.14*(1+Math.sin(t+i))/2)+")";
+    ctx.beginPath();ctx.arc(x,y,i%5===0?2:1,0,Math.PI*2);ctx.fill();
+  }
+}
+let lastDraw=0,artVisible=true;
+function animate(ms){
+  if(artVisible && (motion.matches || ms-lastDraw>=32)){drawArt(ms);lastDraw=ms}
+  if(!motion.matches && artVisible)frame=requestAnimationFrame(animate);
+}
+new IntersectionObserver(entries=>{
+  const visible=entries[0].isIntersecting;
+  if(visible!==artVisible){artVisible=visible;cancelAnimationFrame(frame);if(visible)frame=requestAnimationFrame(animate)}
+}).observe(canvas);
+function restartArt(){cancelAnimationFrame(frame);resizeArt();frame=requestAnimationFrame(animate)}
+window.addEventListener("resize",restartArt);
+document.querySelector(".hero").addEventListener("pointermove",e=>{targetPointer=(e.clientX/Math.max(width,1)-.5)*2});
+document.querySelector(".hero").addEventListener("pointerleave",()=>{targetPointer=0});
+motion.addEventListener("change",restartArt);
+restartArt();
+const word=document.getElementById("hero-word"), words=["speed.","scale.","precision."];
+let wordIndex=0;
+setInterval(()=>{
+  if(motion.matches)return;
+  wordIndex=(wordIndex+1)%words.length;
+  word.animate([{opacity:0,transform:"translateY(8px)"},{opacity:1,transform:"translateY(0)"}],{duration:350,easing:"ease-out"});
+  word.textContent=words[wordIndex];
+},4200);
+</script>
+</body>
+</html>
